@@ -1,0 +1,5 @@
+{
+  "name": "NewsAudioSummarizer",
+  "description": "An application that generates personalized audio news summaries based on user-selected sources, categories, and desired length.",
+  "requestFramePermissions": []
+}
